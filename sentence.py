@@ -1,0 +1,11 @@
+import numpy
+user=input("Enter a full sentence:\n")
+clean=user.strip().split(" ")
+set_result=set(clean)
+sort=sorted(set_result)
+tuple_result=tuple(sort)
+array_result=numpy.array(tuple_result)
+print("\nOriginal sentence:", user)
+print("\nSet of unique words:", set_result)
+print("\nAlphabetically sorted tuple:", tuple_result)
+print("\nNumPy array of words:", array_result)
